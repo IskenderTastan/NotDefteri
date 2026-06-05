@@ -1,0 +1,79 @@
+/* Sayfanın genel arka planını siyah yap */
+body {
+  background-color: rgb(12, 11, 11) !important; /* Koyu gri/siyah tonu */
+  color: white !important;             /* Genel yazı rengini beyaz yap */
+}
+
+
+
+
+/* --- BUTON --- */
+.ozel-ekle-butonu {
+  width: 100%;
+  padding: 25px 0;
+  background-color: red;
+  color: white;
+  border: 2px solid red;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+.ozel-ekle-butonu:hover {
+  background-color: blue;
+  border-color: blue;
+  color: black;
+}
+
+/* --- KARTLAR --- */
+.ozel-kart {
+  width: 150px;
+  height: 150px;
+  background-color: rgb(231, 10, 231) !important;
+  border: 2px solid black !important;
+  border-radius: 20px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  /* transition'ı sadece transform'a uyguluyoruz ki renk değişimi anlık olsun */
+  transition: transform 0.3s ease !important; 
+  color: white !important;
+  padding: 10px;
+  text-align: center;
+  /* ÖNEMLİ: Alt katmanla renk karışmasını engelle */
+  z-index: 1; 
+}
+
+.ozel-kart:hover {
+  background-color: rgb(206, 206, 4) !important;
+  border-color: black !important;
+  color: black !important;
+  transform: scale(1.05) !important;
+  z-index: 10; /* Üzerine gelince kartı en üste çıkar */
+}
+
+.ozel-kart-baslik {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 130px;
+  font-weight: bold;
+}
+
+/* Modal başlığının dışarı taşmasını engeller */
+.modal-baslik-uzun {
+  word-break: break-all !important; /* Kelime ne kadar uzun olursa olsun böl */
+  word-wrap: break-word !important; /* Alternatif bölme kuralı */
+  white-space: normal !important;   /* Metnin alt satıra geçmesine izin ver */
+  display: block;                   /* Kutunun içine sığmasını garantile */
+  width: 100%;                      /* Genişliği modal ile kısıtla */
+}
+
+/* Eğer içerik kısmı (icerik) da taşarsa diye */
+.modal-body {
+  word-break: break-all !important;
+  white-space: pre-wrap !important;
+}
